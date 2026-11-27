@@ -1,6 +1,6 @@
 # Simple Calculator
 
-A simple command line calculator written in Python.
+A beginner friendly Python calculator for basic arithmetic operations.
 
 ## Features
 

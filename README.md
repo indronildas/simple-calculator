@@ -1,6 +1,6 @@
 # Simple Calculator
 
-A simple command line calculator written in Python.
+A calculator that supports add, subtract, multiply, divide and power.
 
 ## Features
 

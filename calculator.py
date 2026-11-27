@@ -13,12 +13,15 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
+def power(a, b):
+    return a ** b
 
 OPERATIONS = {
     "+": add,
     "-": subtract,
     "*": multiply,
     "/": divide,
+    "**": power,
 }
 
 def main():
